@@ -1,0 +1,9 @@
+# Bỏ qua file chứa biến môi trường (KHÔNG BAO GIỜ ĐƯỢC ĐẨY LÊN GITHUB)
+.env
+
+# Bỏ qua thư mục cache của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua các file backup database (tránh làm nặng repo GitHub)
+database_backups/
